@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "eeg-neuroforecasting",
-  "description": "This dataset contains EEG recordings collected for the eeg-neuroforecasting project, which investigates whether neural activity measured with EEG can be used to forecast outcomes at the population level. It is organized according to the EEG-BIDS specification, and the accompanying analysis code is available on GitHub.",
+  "description": "EEG dataset named eeg-neuroforecasting, collected by Veillette, Heald, Wittenbrink and Nusbaum and organized in BIDS format. It is a NEMAR-hosted copy of OpenNeuro dataset ds004284. The README gives little information about the experimental paradigm, so the scientific context is inferred from the dataset name.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -17,11 +17,6 @@
     },
     {
       "term": "neuroforecasting"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "BIDS"
@@ -71,7 +66,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "0870112ff6e198fcd0b84d6849876d741a32f408efcdb0ae67c267b1d2c25b6c"
+  "source_hash": "3c5d97fafcf4bb4c8343af3930ed5cff08017e9c1b437c873044faba9368d71f"
 }
